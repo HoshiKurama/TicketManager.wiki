@@ -41,11 +41,15 @@ If a permission node lacks this sort of distinction, it does not take into accou
 | ticketmanager.notify.onClose.self | See when own ticket has been closed |
 | ticketmanager.notify.onClose.others | See when any ticket has been closed |
 | ticketmanager.notify.onCreate | See when new tickets are created |
-| ticketmanager.notify.* | wildcard node for ALL notifications. Refer to other table |
+| ticketmanager.notify.update | See when a new update is available | 
+| ticketmanager.notify.* | wildcard node for ALL notifications |
+| ticketmanager.notify.staff | Similar to notify.* but further explained below |
 | ticketmanager.manage | Refer to other table |
 | ticketmanager.basic | Refer to other table |
-| ticketmanager.* | wildcard for ALL TicketManager permission nodes. |
-  
+| ticketmanager.* | wildcard for ALL TicketManager permission nodes. |  
+
+### ticketmanager.notify.staff Child Permissions:
+This permission node contains all the same child permissions as ticketmanager.notify.* with exception to TWO nodes: the warning node and the update node.  
 ### ticketmanager.manage Child Permissions:
 This permission node contains general permissions for moderators. This does NOT contain ticketmanager.basic, so please give your mods that permission too or make them inherit from a permission group that contains it
 | Child Permissions: |
@@ -54,7 +58,7 @@ This permission node contains general permissions for moderators. This does NOT 
 | ticketmanager.close.others |
 | ticketmanager.comment.others |
 | ticketmanager.history.others |
-| ticketmanager.notify.* |
+| ticketmanager.notify.staff |
 | ticketmanager.help.all |
 | ticketmanager.assign |
 | ticketmanager.setpriority |
