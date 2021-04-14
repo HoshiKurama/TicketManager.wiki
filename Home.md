@@ -1,6 +1,17 @@
 # TicketManager
 TicketManager is a powerful Spigot/Paper plugin with an extensive set of permissions available, plus a few pre-made nodes that give access to a number of other nodes. This wiki page serves to give advice on all commands and permissions
 
+# Installation Instructions:
+* Drag and drop TicketManager plugin into plugins folder
+* Start server and wait for TicketManager folder to generate inside the plugins folder
+* Open config file inside TicketManager folder and fill out database information
+* Execute the command /ticket reload
+* Now you just need to set up permissions! You can either pick the exact permission nodes you need, or you can make use of some pre-defined group nodes!  
+
+Admin: ticketmanager.*  
+Moderator: ticketmanager.manage and ticketmanager.basic  
+Players: ticketmanager.basic  
+
 # Permissions
 TicketManager has an extensive list of permission nodes, and most behaviour can be altered by these nodes.  
 Please note that some nodes have two versions: _node.self_ and _node.others_. Commands associated with this style of permission occur when the command has a built in “duality.”  
