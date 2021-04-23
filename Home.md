@@ -100,9 +100,8 @@ Commands are the only way to interact with TicketManager (with exception to clic
 | Command: | Silent Variation | Usage |
 | --- |  --- |   --- |
 | /ticket claim \<Ticket ID\> | /ticket s.claim \<Ticket ID\> | Assigns ticket to yourself |
-| /ticket reopen \<Ticket ID\> | /ticket s.reopen \<Ticket ID\> | Reopens ticket |
-| /ticket teleport \<Ticket ID\> || Teleport user 
-to ticket creation location |
+| /ticket reopen \<Ticket ID\> | /ticket s.reopen \<Ticket ID\> | Reopens ticket
+| /ticket teleport \<Ticket ID\> || Teleport user to ticket creation location |
 | /ticket view \<Ticket ID\> || View full ticket |
 | /ticket unassign \<Ticket ID\> | /ticket s.unassign \<Ticket ID\> | Assign ticket back to nobody |
 | /ticket assign \<Ticket ID\> \<Assignment> | /ticket s.assign \<Ticket ID\> \<Assignment> | Assign ticket to anything or anyone |
