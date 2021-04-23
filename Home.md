@@ -93,7 +93,7 @@ This permission node contains basic permission for players.
 | ticketmanager.notify.playerJoinUpdatedTickets |
   
 # Commands
-Commands are the only way to interact with TicketManager (with exception to clickable text). Note that for the search and history commands, console can be targeted with “console” (case insensitive). 
+Commands are the only way to interact with TicketManager (with exception to clickable text). Note that for the search and history commands, console can be targeted with “console” (case insensitive).  
 [] represents optional parameter  
 <> represents required parameter  
 ... inside either [] or <> means the parameter’s length can vary
