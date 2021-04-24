@@ -31,6 +31,7 @@ If a permission node lacks this sort of distinction, it does not take into accou
 | ticketmanager.create | Access to _/ticket create_ |
 | ticketmanager.assign | Access to _/ticket assign_, _/ticket claim_, and _/ticket unassign_ |
 | ticketmanager.list | Access to _/ticket list_ |
+| ticketmanager.convertdatabase | Access to _/ticket convertdatabase_ |
 | ticketmanager.setpriority | Access to _/ticket setpriority_ |
 | ticketmanager.view.self | Ability to perform _/ticket view_ on own ticket |
 | ticketmanager.view.others | Ability to perform _/ticket view_ on any ticket |
@@ -42,7 +43,7 @@ If a permission node lacks this sort of distinction, it does not take into accou
 | ticketmanager.history.others | Ability to perform _/ticket history_ on anyone |
 | ticketmanager.help.basic | Ability to perform _/ticket help_ or _/ticket_ and get basic help |
 | ticketmanager.help.all | Ability to perform _/ticket help_ or _/ticket_ and get all other commands |
-| ticketmanager.notify.warning | See error chat messages. Only triggers on unforeseen issues or database problems |
+| ticketmanager.notify.warning | See error chat messages. Triggers on unforeseen issues, database problems, or when the database is being converted |
 | ticketmanager.notify.scheduledopentickets | See number of open tickets and amount assigned to player at regular intervals |
 | ticketmanager.notify.scheduledUpdatedTickets | See IDs of own tickets that have been updated |
 | ticketmanager.notify.playerJoinOpenTickets | See number of open tickets and amount assigned to player upon joining |
@@ -112,6 +113,7 @@ Commands are the only way to interact with TicketManager (with exception to clic
 | /ticket history [User] || View a user’s ticket history. If user lacks ability to see other ticket histories but has ability to view their own ticket history, own ticket history will be returned |
 | /ticket list || View all currently open tickets |
 | /ticket setpriority \<Ticket ID\> \<Priority\> | /ticket s.setpriority \<Ticket ID\> \<Priority\> | Set a ticket’s priority. Level should be between 1 and 5 |
+| /ticket convertdatabase \<From\> \<To\> |  | Converts database from one database to another type.  WARNING: if database already exists in target form, contents will be lost |
 | /ticket search <Constraints...> || Perform a search for all tickets that match all constraints |
   
 ### Search command:
