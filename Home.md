@@ -51,7 +51,7 @@ If a permission node lacks this sort of distinction, it does not take into accou
 | ticketmanager.notify.onClose.self | See when own ticket has been closed |
 | ticketmanager.notify.onClose.others | See when any ticket has been closed |
 | ticketmanager.notify.onCreate | See when new tickets are created |
-| ticketmanager.notify.update | See when a new update is available | 
+| ticketmanager.notify.update | See when a new plugin update is available (DEPRECATED) | 
 | ticketmanager.notify.* | wildcard node for ALL notifications |
 | ticketmanager.notify.staff | Similar to notify.* but further explained below |
 | ticketmanager.manage | Refer to other table |
