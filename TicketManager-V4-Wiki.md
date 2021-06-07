@@ -68,32 +68,29 @@ This node gives access to all command and commandarg nodes. Permission contains 
 
 | --- |
 | ticketmanager.command.assign |
-| 
-| 
+| ticketmanager.command.close.all |
+| ticketmanager.command.close.own |
+| ticketmanager.command.closeAll |
+| ticketmanager.command.comment.all |
+| ticketmanager.command.comment.own |
+| ticketmanager.command.convertDatabase |
+| ticketmanager.command.create |
+| ticketmanager.command.help |
+| ticketmanager.command.history.all |
+| ticketmanager.command.history.own |
+| ticketmanager.command.list |
+| ticketmanager.command.reload |
+| ticketmanager.command.reopen |
+| ticketmanager.command.search |
+| ticketmanager.command.setPriority |
+| ticketmanager.command.teleport |
+| ticketmanager.command.view.all |
+| ticketmanager.command.view.own |
+| ticketmanager.command.viewdeep.all |
+| icketmanager.command.viewdeep.own |
 
+      
 
-      ticketmanager.command.assign: true
-      ticketmanager.command.close.all: true
-      ticketmanager.command.close.own: true
-      ticketmanager.command.closeAll: true
-      ticketmanager.command.comment.all: true
-      ticketmanager.command.comment.own: true
-      ticketmanager.command.convertDatabase: true
-      ticketmanager.command.create: true
-      ticketmanager.command.help: true
-      ticketmanager.command.history.all: true
-      ticketmanager.command.history.own: true
-      ticketmanager.command.list: true
-      ticketmanager.command.reload: true
-      ticketmanager.command.reopen: true
-      ticketmanager.command.search: true
-      ticketmanager.command.setPriority: true
-      ticketmanager.command.teleport: true
-      ticketmanager.command.view.all: true
-      ticketmanager.command.view.own: true
-      ticketmanager.command.viewdeep.all: true
-      ticketmanager.command.viewdeep.own: true
-    default: false
   ticketmanager.notify.change.*:
     description: Wildcard for all status changes on own ticket
     children:
