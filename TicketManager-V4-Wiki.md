@@ -21,6 +21,7 @@ If a permission node lacks this distinction, ticket ownership is not taken into 
 These nodes are the basis of all other nodes.
 | Permission | Usage |
 | --- | --- |
+| **Commands** | |
 | ticketmanager.command.assign | Access to _/ticket assign_ |
 | ticketmanager.command.close.all | Access to _/ticket close_ for any ticket |
 | ticketmanager.command.close.own | Access to _/ticket close_ only for own tickets |
@@ -42,18 +43,22 @@ These nodes are the basis of all other nodes.
 | ticketmanager.command.view.own | Access to _/ticket view_ only for own tickets |
 | ticketmanager.command.viewdeep.all | Access to _/ticket deepview_ for any ticket |
 | ticketmanager.command.viewdeep.own | Access to _/ticket deepview_ only for own tickets |
+| **Command Related** | |
 | ticketmanager.commandArg.cooldown.override | Override for command cooldowns (if enabled) |
 | ticketmanager.commandArg.silence | Access to silent command versions |
-| ticketmanager.commandArg.autotab | Access to autotab |
+| ticketmanager.commandArg.autotab | Access to auto-tab |
+| **Overall Status** | |
 | ticketmanager.notify.openTickets.onJoin | See number of open and assigned tickets on login |
 | ticketmanager.notify.openTickets.scheduled | See number of open and assigned tickets at regular intervals |
 | ticketmanager.notify.unreadUpdates.onJoin | See own tickets with unread updates on login |
 | ticketmanager.notify.unreadUpdates.scheduled | See own tickets with unread updates at regular intervals |
 | ticketmanager.notify.warning | See modified stacktrace in-game on unexpected errors |
 | ticketmanager.notify.info | See general plugin information, such as reloads and plugin locks/unlocks |
+| **Individual Ticket Changes (Creator-Side)** | |
 | ticketmanager.notify.change.comment | See when someone other than creator comments on their ticket |
 | ticketmanager.notify.change.close | See when someone other than creator closes their ticket |
 | ticketmanager.notify.change.reopen | See when someone other than creator reopens their ticket |
+| **Mass Notify Ticket Events** | |
 | ticketmanager.notify.massNotify.assign | See all ticket assignment events | 
 | ticketmanager.notify.massNotify.close | See all ticket close events |
 | ticketmanager.notify.massNotify.comment | See all ticket comment events |
@@ -167,4 +172,39 @@ Preset for what I believe most servers will give to moderators. This node also i
 | ticketmanager.notify.openTickets.onJoin |
 | ticketmanager.notify.openTickets.scheduled |
 | ticketmanager.notify.info |
-| ticketmanager.massNotify.* |
+| ticketmanager.massNotify.* |  
+
+# Commands 
+With exception to clickable text, commands are currently the only way to interact with TicketManager. There are a few important things to note:  
+* TicketManager V4 has multi-language support. This means that when a user interacts with TicketManager, the plugin will attempt to tailor the experience (commands, responses, auto-tab, etc) to the language set by the client. However, if this language is not found, the server will default to the preferred language set in config. If the preferred language is not found, Canadian English is used.
+* By default multi-language support is enabled. This can be changed by forcing a particular locale in the config.
+* In multi-language mode, users **MUST** perform commands in the way the active locale expects. For example, if TicketManager decides to use German for a particular, then that user must use German. This prevents any scenario where two languages use the same word but mean different commands (eg: "bapple" in A translates to "comment" while "bapple" in B translates to "close") This may sound like it would make commands difficult, but since auto-tab is also localized, using auto-tab will ensure the proper command is used. If this feature is undesired, a particular locale may be enforced in config, making all users abide by that locale.
+* Users (except console), permissions, and ticket comments are the only parts not localized.
+* To target console in a command, use the localized word for console. (English uses "Console" exactly and is available for auto-tab where applicable)
+* TicketManager now supports group assignments! To assign a ticket to a group, use the format "::\<Group\>". For example, assigning to group Developer would be _::Developer_ and assigning to group Moderator would be _::Moderator_.
+### Format:
+[] represents optional parameter  
+<> represents required parameter  
+... inside either [] or <> means the parameter’s length can vary  
+| Command: | Silent Variation | Usage |
+| --- |  --- |   --- |
+| /ticket assign \<ID\> \<Assignment...> | /ticket s.assign \<ID\> \<Assignment...> | Assign ticket to target. Can be a user, phrase, or group |
+| /ticket claim \<ID\> | /ticket s.claim \<ID\> | Assigns ticket to yourself |
+| /ticket close \<ID\> | /ticket s.close \<ID\> | Close ticket |
+| /ticket closeall \<Lower ID\> \<Upper ID\> | /ticket s.closeall \<Lower ID\> \<Upper ID\> | Closes all tickets between the bounds inclusive |
+| /ticket comment \<ID\> \<Message...\> | /ticket s.comment \<ID\> \<Message...\> | Comment on a ticket |
+| /ticket convertdatabase \<Target Type\> |  | Converts database from the active type to another type. Database will be created if needed. If target database table already exists, data will be added to data already in table |
+| /ticket create <Message...> | | Creates a ticket |
+| /ticket help | | Lists help page, and only shows commands user has access to |
+| /ticket history [User] [Page] | | View a user’s ticket history |
+| /ticket list | | View all currently open tickets |
+| /ticket listassigned | | View all currently open tickets assigned to you |
+| /ticket reload | | Reload plugin |
+| /ticket reopen \<ID\> | /ticket s.reopen \<ID\> | Reopens ticket |
+| /ticket search <Constraints...> | | Perform a search for all tickets that match all constraints |
+| /ticket setpriority \<ID\> \<Priority\> | /ticket s.setpriority \<TID\> \<Priority\> | Set a ticket’s priority. Priority should be between 1 and 5 inclusive |
+| /ticket teleport \<ID\> | | Teleport to ticket creation location |
+| /ticket version | | Get plugin version and wiki link |
+| /ticket view \<ID\> | | View ticket information with comments |
+| /ticket deepview \<ID\> | | View ticket information along with all actions |
+| /ticket unassign \<ID\> | /ticket s.unassign \<ID\> | Assign ticket back to nobody |
