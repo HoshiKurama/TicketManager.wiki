@@ -65,7 +65,7 @@ These nodes are the basis of all other nodes.
 
 ### ticketmanager.command.*  
 This node gives access to all command and commandarg nodes. Permission contains the following:  
-
+| Included Nodes |
 | --- |
 | ticketmanager.command.assign |
 | ticketmanager.command.close.all |
@@ -87,82 +87,84 @@ This node gives access to all command and commandarg nodes. Permission contains 
 | ticketmanager.command.view.all |
 | ticketmanager.command.view.own |
 | ticketmanager.command.viewdeep.all |
-| icketmanager.command.viewdeep.own |
+| ticketmanager.command.viewdeep.own |  
 
+### ticketmanager.notify.change.*  
+Contains all status change notification on own ticket. Applied to normal players for instant status updates for certain actions. Node contains the following permissions:
+| Included Nodes |
+| --- |
+| ticketmanager.notify.change.comment |
+| ticketmanager.notify.change.close |
+| ticketmanager.notify.change.reopen |  
       
+### ticketmanager.massNotify.*  
+Contains all mass notifications for any ticket events. Node contains the following permissions:
+| Included Nodes |
+| --- |
+| ticketmanager.notify.massNotify.assign |
+| ticketmanager.notify.massNotify.close |
+| ticketmanager.notify.massNotify.comment |
+| ticketmanager.notify.massNotify.create |
+| ticketmanager.notify.massNotify.massClose |
+| ticketmanager.notify.massNotify.priority |
+| ticketmanager.notify.massNotify.priority |
 
-  ticketmanager.notify.change.*:
-    description: Wildcard for all status changes on own ticket
-    children:
-      ticketmanager.notify.change.comment: true
-      ticketmanager.notify.change.close: true
-      ticketmanager.notify.change.reopen: true
-    default: false
-  ticketmanager.massNotify.*:
-    description: Wildcard for all mass notifications (except errors and plugin info)
-    children:
-      ticketmanager.notify.massNotify.assign: true
-      ticketmanager.notify.massNotify.close: true
-      ticketmanager.notify.massNotify.comment: true
-      ticketmanager.notify.massNotify.create: true
-      ticketmanager.notify.massNotify.massClose: true
-      ticketmanager.notify.massNotify.priority: true
-      ticketmanager.notify.massNotify.reopen: true
-    default: false
-  ticketmanager.notify.*:
-    description: Wildcard for all notification permissions
-    children:
-      ticketmanager.notify.openTickets.onJoin: true
-      ticketmanager.notify.openTickets.scheduled: true
-      ticketmanager.notify.unreadUpdates.onJoin: true
-      ticketmanager.notify.unreadUpdates.scheduled: true
-      ticketmanager.notify.warning: true
-      ticketmanager.notify.info: true
-      ticketmanager.massNotify.*: true
-      ticketmanager.notify.change.*: true
-    default: false
-  ticketmanager.*:
-    description: Wildcard for all TicketManager permissions
-    children:
-      ticketmanager.notify.*: true
-      ticketmanager.command.*: true
-      ticketmanager.commandArg.cooldown.override: true
-      ticketmanager.commandArg.silence: true
-      ticketmanager.commandArg.autotab: true
-    default: op
-  ticketmanager.basic:
-    description: Preset for normal users
-    children:
-      ticketmanager.command.close.own: true
-      ticketmanager.command.comment.own: true
-      ticketmanager.command.create: true
-      ticketmanager.command.help: true
-      ticketmanager.command.history.own: true
-      ticketmanager.command.view.own: true
-      ticketmanager.commandArg.autotab: true
-      ticketmanager.notify.unreadUpdates.onJoin: true
-      ticketmanager.notify.unreadUpdates.scheduled: true
-      ticketmanager.notify.change.*: true
-    default: false
-  ticketmanager.manage:
-    description: Preset for staff (includes ticketmanager.basic)
-    children:
-      ticketmanager.basic: true
-      ticketmanager.command.assign: true
-      ticketmanager.command.claim: true
-      ticketmanager.command.close.all: true
-      ticketmanager.command.comment.all: true
-      ticketmanager.command.list: true
-      ticketmanager.command.reopen: true
-      ticketmanager.command.search: true
-      ticketmanager.command.setPriority: true
-      ticketmanager.command.view.all: true
-      ticketmanager.command.viewdeep.all: true
-      ticketmanager.command.viewdeep.own: true
-      ticketmanager.command.history.all: true
-      ticketmanager.commandArg.cooldown.override: true
-      ticketmanager.notify.openTickets.onJoin: true
-      ticketmanager.notify.openTickets.scheduled: true
-      ticketmanager.notify.info: true
-      ticketmanager.massNotify.*: true
-    default: false
+### ticketmanager.notify.*  
+Contains all notification permissions. Contains the following permissions
+| Included Nodes |
+| --- |
+| ticketmanager.notify.openTickets.onJoin |
+| ticketmanager.notify.openTickets.scheduled |
+| ticketmanager.notify.unreadUpdates.onJoin |
+| ticketmanager.notify.unreadUpdates.scheduled |
+| ticketmanager.notify.warning |
+| ticketmanager.notify.info |
+| ticketmanager.massNotify.* |
+| ticketmanager.notify.change.* |  
+
+### ticketmanager.*  
+Wildcard for all TicketManager permissions. Contains the following nodes:  
+| Included Nodes |
+| --- |
+| ticketmanager.notify.* |
+| ticketmanager.command.* |
+| ticketmanager.commandArg.cooldown.override |
+| ticketmanager.commandArg.silence |
+| ticketmanager.commandArg.autotab |  
+
+### ticketmanager.basic  
+Preset for what I believe most servers will give normal players. Contains the following nodes:  
+| Included Nodes |
+| --- |
+| ticketmanager.command.close.own |
+| ticketmanager.command.comment.own |
+| ticketmanager.command.create |
+| ticketmanager.command.help |
+| ticketmanager.command.history.own |
+| ticketmanager.command.view.own |
+| ticketmanager.commandArg.autotab |
+| ticketmanager.notify.unreadUpdates.onJoin |
+| ticketmanager.notify.unreadUpdates.scheduled |
+| ticketmanager.notify.change.* |
+
+### ticketmanager.manage  
+Preset for what I believe most servers will give to moderators. This node also includes _ticketmanager.basic_. Contains the following nodes:
+| Included Nodes |
+| --- |
+| ticketmanager.basic |
+| ticketmanager.command.assign |
+| ticketmanager.command.close.all |
+| ticketmanager.command.comment.all |
+| ticketmanager.command.list |
+| ticketmanager.command.reopen |
+| ticketmanager.command.search |
+| ticketmanager.command.setPriority |
+| ticketmanager.command.view.all |
+| ticketmanager.command.viewdeep.all |
+| ticketmanager.command.viewdeep.own |
+| ticketmanager.command.history.all |
+| ticketmanager.commandArg.cooldown.override |
+| ticketmanager.notify.openTickets.onJoin |
+| ticketmanager.notify.openTickets.scheduled |
+| ticketmanager.notify.info |
+| ticketmanager.massNotify.* |
