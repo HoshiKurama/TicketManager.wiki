@@ -208,3 +208,29 @@ With exception to clickable text, commands are currently the only way to interac
 | /ticket view \<ID\> | | View ticket information with comments |
 | /ticket deepview \<ID\> | | View ticket information along with all actions |
 | /ticket unassign \<ID\> | /ticket s.unassign \<ID\> | Assign ticket back to nobody |
+
+
+## Search Command  
+The search command is a powerful staff tool to find all tickets that meet certain criteria. A few things to note about this command:
+* Individual criteria order does not matter (this will make more sense later).
+* In the event the same criteria type is used more than once in a given search, only the last instance of the given criteria type will be taken.
+* Locale-specific, so using auto-tab is your best friend.
+* Only exact constraint matches will make it to the search; any non-supported constraints are filtered out.
+* Console can be targeted where applicable using locale specific word for console (English uses "Console" exact and may be auto-completed).
+* Constraint type and value are separated by a colon (:). When multiple values are supported, a comma (,) is used to separate values.  
+
+| Constraint Types | Argument Information | Example |
+| --- |  --- |  --- |
+| assignedto | String ticket is assigned to | assignedto:HoshiKurama  assignedto:Console  assignedto:::Developer |
+| creator | Username of creator | creator:HoshiKurama  creator:Console |
+| keywords | Ticket must contain all keywords in its comment, not necessarily inside the same comment | keywords:Kotlin  keywords:Kotlin 
+ keywords:Kotlin,rewrite |
+| priority | Priority between 1 and 5 | priority:3 |
+| status | “OPEN” or “CLOSED” | status:OPEN  status:CLOSED |
+| time | Maximum relative age of the ticket. s,m,h,d,w,y are valid time frames to use | time:2d  time:3y34w14d6h14m4s |
+| world | Name of the world the ticket was made in | world:world_THE_END | 
+ 
+**Example:**  
+_Same search but different constraint order. Order does not matter._  
+/ticket search creator:HoshiKurama time:4h priority:3  
+/ticket search time:4h creator:HoshiKurama priority:3
