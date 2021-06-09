@@ -17,7 +17,7 @@ NOTE: Any node with a _node.all_ and _node.own_ means the associated command has
 *_node.own_ will only allow the command to be executed if the command sender created the ticket in question.  
 If a permission node lacks this distinction, ticket ownership is not taken into account.
 
-### Elementary Nodes:  
+## Elementary Nodes:  
 These nodes are the basis of all other nodes.
 | Permission | Usage |
 | --- | --- |
@@ -67,11 +67,13 @@ These nodes are the basis of all other nodes.
 | ticketmanager.notify.massNotify.priority | See all ticket priority change events |
 | ticketmanager.notify.massNotify.reopen | See all ticket reopen events |
 
+## Composition Permissions Nodes
+These permission nodes contain other permissions nodes inside of them.
 
-### ticketmanager.command.*  
-This node gives access to all command and commandarg nodes. Permission contains the following:  
-| Included Nodes |
+| ticketmanager.command.* |
 | --- |
+| Gives access to all command and commandarg nodes |
+| **============ Included Nodes ============** |
 | ticketmanager.command.assign |
 | ticketmanager.command.close.all |
 | ticketmanager.command.close.own |
@@ -92,20 +94,22 @@ This node gives access to all command and commandarg nodes. Permission contains 
 | ticketmanager.command.view.all |
 | ticketmanager.command.view.own |
 | ticketmanager.command.viewdeep.all |
-| ticketmanager.command.viewdeep.own |  
+| ticketmanager.command.viewdeep.own | 
 
-### ticketmanager.notify.change.*  
-Contains all status change notification on own ticket. Applied to normal players for instant status updates for certain actions. Node contains the following permissions:
-| Included Nodes |
+
+| ticketmanager.notify.change.* |
 | --- |
+| All status changes for end player instant status updates |
+| **============= Included Nodes ============** |
 | ticketmanager.notify.change.comment |
 | ticketmanager.notify.change.close |
 | ticketmanager.notify.change.reopen |  
-      
-### ticketmanager.massNotify.*  
-Contains all mass notifications for any ticket events. Node contains the following permissions:
-| Included Nodes |
+
+
+| ticketmanager.massNotify.* |
 | --- |
+| All mass notifications for any ticket events |
+| **========= Included Nodes ========** |
 | ticketmanager.notify.massNotify.assign |
 | ticketmanager.notify.massNotify.close |
 | ticketmanager.notify.massNotify.comment |
@@ -114,10 +118,11 @@ Contains all mass notifications for any ticket events. Node contains the followi
 | ticketmanager.notify.massNotify.priority |
 | ticketmanager.notify.massNotify.priority |
 
-### ticketmanager.notify.*  
-Contains all notification permissions. Contains the following permissions
-| Included Nodes |
+
+| ticketmanager.notify.*  |
 | --- |
+| All notification permissions |
+| **========== Included Nodes =========** |
 | ticketmanager.notify.openTickets.onJoin |
 | ticketmanager.notify.openTickets.scheduled |
 | ticketmanager.notify.unreadUpdates.onJoin |
@@ -127,20 +132,22 @@ Contains all notification permissions. Contains the following permissions
 | ticketmanager.massNotify.* |
 | ticketmanager.notify.change.* |  
 
-### ticketmanager.*  
-Wildcard for all TicketManager permissions. Contains the following nodes:  
-| Included Nodes |
+
+| ticketmanager.* |
 | --- |
+| All TicketManager permissions |
+| **========= Included Nodes =========** |
 | ticketmanager.notify.* |
 | ticketmanager.command.* |
 | ticketmanager.commandArg.cooldown.override |
 | ticketmanager.commandArg.silence |
 | ticketmanager.commandArg.autotab |  
 
-### ticketmanager.basic  
-Preset for what I believe most servers will give normal players. Contains the following nodes:  
-| Included Nodes |
+
+| ticketmanager.basic |
 | --- |
+| Preset for what I believe most servers will give normal players |
+| **============== Included Nodes ==============** |
 | ticketmanager.command.close.own |
 | ticketmanager.command.comment.own |
 | ticketmanager.command.create |
@@ -152,10 +159,11 @@ Preset for what I believe most servers will give normal players. Contains the fo
 | ticketmanager.notify.unreadUpdates.scheduled |
 | ticketmanager.notify.change.* |
 
-### ticketmanager.manage  
-Preset for what I believe most servers will give to moderators. This node also includes _ticketmanager.basic_. Contains the following nodes:
-| Included Nodes |
+
+| ticketmanager.manage |
 | --- |
+| Preset for what I believe most servers will give to moderators |
+| **============== Included Nodes ==============** |
 | ticketmanager.basic |
 | ticketmanager.command.assign |
 | ticketmanager.command.close.all |
