@@ -54,6 +54,7 @@ These nodes are the basis of all other nodes.
 | ticketmanager.notify.unreadUpdates.scheduled | See own tickets with unread updates at regular intervals |
 | ticketmanager.notify.warning | See modified stacktrace in-game on unexpected errors |
 | ticketmanager.notify.info | See general plugin information, such as reloads and plugin locks/unlocks |
+| ticketmanager.notify.pluginUpdate | See when there's a plugin update on login |
 | **Individual Ticket Changes (Creator-Side)** | |
 | ticketmanager.notify.change.comment | See when someone other than creator comments on their ticket |
 | ticketmanager.notify.change.close | See when someone other than creator closes their ticket |
@@ -130,6 +131,7 @@ These permission nodes contain other permissions nodes inside of them.
 | ticketmanager.notify.warning |
 | ticketmanager.notify.info |
 | ticketmanager.massNotify.* |
+| ticketmanager.notify.pluginUpdate |
 | ticketmanager.notify.change.* |  
 
 
@@ -230,9 +232,11 @@ The search command is a powerful staff tool to find all tickets that meet certai
 | Constraint Types | Argument Information | Example |
 | --- |  --- |  --- |
 | assignedto | String ticket is assigned to | assignedto:HoshiKurama  assignedto:Console  assignedto:::Developer |
+| closedby | Username of user who has closed the ticket before | closedby:HoshiKurama
 | creator | Username of creator | creator:HoshiKurama  creator:Console |
 | keywords | Ticket must contain all keywords in its comment, not necessarily inside the same comment | keywords:Kotlin  keywords:Kotlin 
  keywords:Kotlin,rewrite |
+| lastclosedby | Username of user who was last to close ticket | lastclosedby:HoshiKurama |
 | priority | Priority between 1 and 5 | priority:3 |
 | status | “OPEN” or “CLOSED” | status:OPEN  status:CLOSED |
 | time | Maximum relative age of the ticket. s,m,h,d,w,y are valid time frames to use | time:2d  time:3y34w14d6h14m4s |
