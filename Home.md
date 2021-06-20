@@ -8,5 +8,5 @@ Previous TicketManager information:
 [TicketManager 2 and 3 Wiki](https://github.com/HoshiKurama/TicketManager/wiki/All-about-TicketManager-2-&-3)
   
 Other pages:  
-[Database Update Information:](https://github.com/HoshiKurama/TicketManager/wiki/Database-Update-Information)
+[Database Update Information:](https://github.com/HoshiKurama/TicketManager/wiki/Database-Update-Information)  
 [Spigot Page](https://www.spigotmc.org/resources/ticketmanager.91178/)
