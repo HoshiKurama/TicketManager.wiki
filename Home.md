@@ -9,3 +9,4 @@ Previous TicketManager information:
   
 Other pages:  
 [Database Update Information:](https://github.com/HoshiKurama/TicketManager/wiki/Database-Update-Information)
+[Spigot Page](https://www.spigotmc.org/resources/ticketmanager.91178/)
