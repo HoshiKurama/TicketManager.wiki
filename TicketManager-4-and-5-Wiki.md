@@ -1,7 +1,8 @@
 # TicketManager
-TicketManager is a powerful Bukkit-API plugin designed with both the end-user and the staff alike. Extensive customization exists through the config file and through permissions, so a variety of servers can tailor the plugin to suit their needs!  
+TicketManager is a powerful Spigot/Paper plugin designed for both the end-user and staff alike. Extensive customization exists through the config file and through permissions, so a variety of servers can tailor the plugin to suit their needs!  
 
 # Installation Instructions:
+* (Version 5+ Only) Download the correct jar file based on the server type you run. Spigot servers should download the Spigot version, designated by “Spigot” in the file name. Paper servers should download the Paper version, designated by “Paper” in the file name.
 * Drag and drop TicketManager plugin into plugins folder
 * Start server
 * Now you just need to set up permissions! You can either pick the exact permission nodes you need, or you can make use of some pre-defined group nodes!  
