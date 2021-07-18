@@ -1,6 +1,9 @@
 # TicketManager
 TicketManager is a powerful Spigot/Paper plugin designed for both the end-user and staff alike. Extensive customization exists through the config file and through permissions, so a variety of servers can tailor the plugin to suit their needs!  
 
+# Note
+This wiki page specifically refers to TicketManager version 4.0.1 and is kept around as legacy documentation of MC 1.16. Users looking for 4.1.0 will not receive help as they should be downloading TicketManager 5+.
+
 # Installation Instructions:
 * Drag and drop TicketManager plugin into plugins folder
 * Start server
