@@ -233,10 +233,9 @@ The search command is a powerful staff tool to find all tickets that meet certai
 | Constraint Types | Argument Information | Example |
 | --- |  --- |  --- |
 | assignedto | String ticket is assigned to | assignedto:HoshiKurama  assignedto:Console  assignedto:::Developer |
-| closedby | Username of user who has closed the ticket before | closedby:HoshiKurama
+| closedby | Username of user who has closed the ticket before | closedby:HoshiKurama |
 | creator | Username of creator | creator:HoshiKurama  creator:Console |
-| keywords | Ticket must contain all keywords in its comment, not necessarily inside the same comment | keywords:Kotlin  keywords:Kotlin 
- keywords:Kotlin,rewrite |
+| keywords | Ticket must contain all keywords in its comment, not necessarily inside the same comment | keywords:Kotlin  keywords:Kotlin,rewrite |
 | lastclosedby | Username of user who was last to close ticket | lastclosedby:HoshiKurama |
 | priority | Priority between 1 and 5 | priority:3 |
 | status | “OPEN” or “CLOSED” | status:OPEN  status:CLOSED |
