@@ -236,8 +236,7 @@ The search command is a powerful staff tool to find all tickets that meet certai
 | --- |  --- |  --- |
 | assignedto | String ticket is assigned to | assignedto:HoshiKurama  assignedto:Console  assignedto:::Developer |
 | creator | Username of creator | creator:HoshiKurama  creator:Console |
-| keywords | Ticket must contain all keywords in its comment, not necessarily inside the same comment | keywords:Kotlin  keywords:Kotlin 
- keywords:Kotlin,rewrite |
+| keywords | Ticket must contain all keywords in its comment, not necessarily inside the same comment | keywords:Kotlin  keywords:Kotlin,rewrite |
 | priority | Priority between 1 and 5 | priority:3 |
 | status | “OPEN” or “CLOSED” | status:OPEN  status:CLOSED |
 | time | Maximum relative age of the ticket. s,m,h,d,w,y are valid time frames to use | time:2d  time:3y34w14d6h14m4s |
