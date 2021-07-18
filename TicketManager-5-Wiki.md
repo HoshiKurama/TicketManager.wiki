@@ -210,6 +210,7 @@ With exception to clickable text, commands are currently the only way to interac
 | /ticket history [User] [Page] | | View a user’s ticket history |
 | /ticket list | | View all currently open tickets |
 | /ticket listassigned | | View all currently open tickets assigned to you |
+| /ticket listunassigned | | View all currently open tickets not assigned to anything/anyone |
 | /ticket reload | | Reload plugin |
 | /ticket reopen \<ID\> | /ticket s.reopen \<ID\> | Reopens ticket |
 | /ticket search <Constraints...> | | Perform a search for all tickets that match all constraints |
