@@ -5,7 +5,7 @@ Latest TicketManager version wiki:
 [TicketManager 5 Wiki](https://github.com/HoshiKurama/TicketManager/wiki/TicketManager-5-Wiki)
   
 Previous TicketManager information:  
-[TicketManager 2 & 3 Wiki](https://github.com/HoshiKurama/TicketManager/wiki/All-about-TicketManager-2-&-3)
+[TicketManager 4 Wiki](https://github.com/HoshiKurama/TicketManager/wiki/TicketManager-4-Wiki)
   
 Other pages:  
 [Database Update Information:](https://github.com/HoshiKurama/TicketManager/wiki/Database-Update-Information)  
