@@ -1,4 +1,4 @@
-Welcome to the TicketManager Wiki This home page serves to point users to the right pages!
+Welcome to the TicketManager Wiki! This home page serves to point users to the right pages!
 
 ## English
 Latest TicketManager version wiki:  
