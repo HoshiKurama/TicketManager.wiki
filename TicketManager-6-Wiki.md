@@ -53,7 +53,9 @@ These nodes are the basis of all other nodes.
 | ticketmanager.notify.openTickets.scheduled | See number of open and assigned tickets at regular intervals |
 | ticketmanager.notify.unreadUpdates.onJoin | See own tickets with unread updates on login |
 | ticketmanager.notify.unreadUpdates.scheduled | See own tickets with unread updates at regular intervals |
-| ticketmanager.notify.warning | See modified stacktrace in-game on unexpected errors |
+| ticketmanager.notify.error.* | Wildcard for all errors |
+| ticketmanager.notify.error.stacktrace | See modified stacktrace in-game |
+| ticketmanager.notify.error.message | See alerts that something went wrong |
 | ticketmanager.notify.info | See general plugin information, such as reloads and plugin locks/unlocks |
 | ticketmanager.notify.pluginUpdate | See when there's a plugin update on login |
 | **Individual Ticket Changes (Creator-Side)** | |
