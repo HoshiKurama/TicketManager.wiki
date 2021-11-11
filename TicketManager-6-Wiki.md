@@ -130,7 +130,8 @@ These permission nodes contain other permissions nodes inside of them.
 | ticketmanager.notify.openTickets.scheduled |
 | ticketmanager.notify.unreadUpdates.onJoin |
 | ticketmanager.notify.unreadUpdates.scheduled |
-| ticketmanager.notify.warning |
+| ticketmanager.notify.error.stacktrace |
+| ticketmanager.notify.error.message |
 | ticketmanager.notify.info |
 | ticketmanager.massNotify.* |
 | ticketmanager.notify.pluginUpdate |
