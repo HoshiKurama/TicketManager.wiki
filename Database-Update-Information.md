@@ -13,6 +13,7 @@ TicketManager has the ability to migrate older databases to newer databases! Thi
 
 | Plugin Major Version | Database Version |
 | --- | --- |
+| TicketManager 7 | V4 |
 | TicketManager 6 | V4 |
 | TicketManager 5 | V4 |
 | TicketManager 4 | V4 |
