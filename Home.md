@@ -2,7 +2,7 @@ Welcome to the TicketManager Wiki! This home page serves to point users to the r
 
 ## English
 Latest TicketManager version wiki:  
-[TicketManager 6 Wiki](https://github.com/HoshiKurama/TicketManager/wiki/TicketManager-6-Wiki)
+[TicketManager 7 Wiki](https://github.com/HoshiKurama/TicketManager/wiki/TicketManager-7-Wiki)
   
 Previous TicketManager information:  
 [TicketManager 4 Wiki](https://github.com/HoshiKurama/TicketManager/wiki/TicketManager-4-Wiki)
