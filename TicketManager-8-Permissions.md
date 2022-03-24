@@ -9,7 +9,7 @@ Most permission nodes are self-explanatory. However, a few nodes use the followi
 
 Nodes without this distinction do not take ticket ownership into account.
 
-## Elementary Nodes
+# Elementary Nodes
 Elementary nodes are nodes which do not contain other nodes. They are responsible for individual permissions.
 ***
 ### Commands
@@ -84,7 +84,7 @@ Immediately notify users of any ticket changes for any ticket.
 | ticketmanager.notify.massNotify.priority | See all ticket priority change events |
 | ticketmanager.notify.massNotify.reopen | See all ticket reopen events |
 ***
-## Compound Permission Nodes
+# Compound Permission Nodes
 The following permission nodes contain other permissions nodes inside of them:
 
 ### ticketmanager.command.* 
