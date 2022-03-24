@@ -1,4 +1,4 @@
-TicketManager has many commands. Sometimes text is clickable, but usually users must interact with the plugin via commands. 
+TicketManager has many commands. Sometimes text is clickable, but usually users must interact with the plugin via commands. The remainder of this page provides details on each TM command.
 
 
 # `assign`
