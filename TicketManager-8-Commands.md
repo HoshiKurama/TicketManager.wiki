@@ -51,7 +51,7 @@ Comments on a ticket.
 # `convertdatabase`
 Writes all data from the active database to the specified database. Plugin does not clear target database, so duplicate data will occur if command runs more than once without clearing previous data on target.
 
-[This page](PUT%20A%20LINK%20HERE) covers database types
+[This page](https://github.com/HoshiKurama/TicketManager/wiki/TicketManager-8-Database-Types) covers database types
 
 Format: `/ticket convertdatabase <Target Type>`
 
