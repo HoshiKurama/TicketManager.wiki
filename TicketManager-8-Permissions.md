@@ -1,4 +1,3 @@
-# Permissions
 TicketManager has many permissions. While users can select individual nodes, individuals desiring immediate plugin functionalty may use the following preset nodes:
  - **`ticketmanager.*`:** Admins
  - **`ticketmanager.manage`:** Moderators
