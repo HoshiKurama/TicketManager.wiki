@@ -3,6 +3,8 @@ TicketManager is a powerful support-ticket plugin designed for both end-users an
 # Download Instructions
 The following subsections describe installation based on your chosen platform. Please download the appropriate version for your platform (Spigot, Paper, Sponge, Velocity, etc).
 
+[Version Compatibility Information](https://github.com/HoshiKurama/TicketManager/wiki/Versioning)
+
 ## Paper
 Forks of Paper should also follow these instructions:
 1. Place `TicketManager-Paper-X.X.X.jar` into plugins folder
