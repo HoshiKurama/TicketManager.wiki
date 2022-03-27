@@ -23,3 +23,16 @@ Previous versions generally follow this pattern but is not guaranteed.
 | `6.1.2` to `7.0.1` | 17 |  |  | ✓ | ✓ | ? |
 | `4.1.0` to `6.1.1` | 16 |  | ✓ |  |  |  |
 | `2.0.0` to `4.0.1` | 11 | ✓ |  |  |  |  |
+
+# Database
+Database versions work independently of plugin versions. The naming scheme comes from the version a new layout was first introduced. TicketManager can only read data from databases on the same version.
+| Plugin Version | Database Version |
+| --- | --- |
+| `8.x.x` | V8 |
+| `7.x.x` | V4 |
+| `6.x.x` | V4 |
+| `5.x.x` | V4 |
+| `4.x.x` | V4 |
+| `3.x.x` | V2 |
+| `2.x.x` | V2 |
+| `1.x.x` | V1 |
