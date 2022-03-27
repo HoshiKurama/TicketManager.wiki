@@ -16,7 +16,7 @@ Forks of Paper should also follow these instructions:
 
 # Directory
 Looking for more information? Each category now has its own page!  
-[Versioning](https://github.com/HoshiKurama/TicketManager/wiki/Versioning)
+[Versioning](https://github.com/HoshiKurama/TicketManager/wiki/Versioning)  
 [Database Types](https://github.com/HoshiKurama/TicketManager/wiki/TicketManager-8-Database-Types)  
 [Commands](https://github.com/HoshiKurama/TicketManager/wiki/TicketManager-8-Commands)  
 [Permissions](https://github.com/HoshiKurama/TicketManager/wiki/TicketManager-8-Permissions)  
