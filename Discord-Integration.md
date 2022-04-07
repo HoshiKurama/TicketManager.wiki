@@ -10,7 +10,7 @@ TicketManager's Discord bot is ran on your MC server. As such, you will need to 
 3. On the left navigation menu, click Bot. Then on the upper-right area, click on "Add Bot" and confirm. You should now see a page similar to the image below. This is the associated bot with the application. From here, you can give your bot a name and a profile picture at any time.
 ![Example](https://i.gyazo.com/989d0115c985ac7df0494b05f21e8709.png)
 4. Ensure that "Public Bot" is toggled off. It's the first option beneath "Authorization Flow".
-5. Click on "OAuth2" from the left navigation menu, scroll down, and fill out everything as described by the picture below. Copy and paste the generated link into a new tab as we will still need this tab.
+5. Click on "OAuth2" from the left navigation menu, click URL generator, scroll down, and fill out everything as described by the picture below. Copy and paste the generated link into a new tab as we will still need this tab.
 ![Example](https://i.gyazo.com/5c0871437e613b55feeea8e78f91e774.png)
 6. Follow the instructions on the screen to add the bot to your server. Congratulations! You now have the bot added to your server! You're not done yet though. You may exit this tab.
 7. Open Discord and go to Settings/Advanced. Turn on Developer mode.
