@@ -16,6 +16,14 @@ Forks of Paper should also follow these instructions:
 2. Start server
 3. Adjust permissions and the newly-generated config file as needed.
 
+## Velocity (As Bridge)
+1. Place `TicketManager-VelocityBridge-X.X.X.jar` into plugins folder
+2. Start proxy. There is no config file for this platform.
+
+## Waterfall (As Bridge)
+1. Place `TicketManager-WaterfallBridge-X.X.X.jar` into plugins folder
+2. Start proxy. There is no config file for this platform.
+
 # Directory
 Looking for more information? Each category now has its own page!  
 [Versioning](https://github.com/HoshiKurama/TicketManager/wiki/Versioning)  
