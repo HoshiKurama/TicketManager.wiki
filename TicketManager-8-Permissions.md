@@ -32,8 +32,9 @@ Responsible for performing commands.
 | ticketmanager.command.reopen | `/ticket reopen` |
 | ticketmanager.command.search | `/ticket search` |
 | ticketmanager.command.setPriority | `/ticket setpriority` |
-| ticketmanager.command.teleport | `/ticket teleport` |
-| ticketmanager.command.view.all | `/ticket view_ for any ticket` |
+| ticketmanager.command.teleport | `/ticket teleport` on same server |
+| ticketmanager.command.proxyteleport | `/ticket teleport` across a proxy network (Paper Only) |
+| ticketmanager.command.view.all | `/ticket view' for any ticket |
 | ticketmanager.command.view.own | `/ticket view` |
 | ticketmanager.command.viewdeep.all | `/ticket deepview` |
 | ticketmanager.command.viewdeep.own | `/ticket deepview` |
@@ -68,9 +69,12 @@ Alerts users of the plugin's status.
 Immediately alert the creator when non-creators modify their tickets.
 | Node | Access |
 | --- | --- |
+| ticketmanager.notify.change.assign | Alert for `/ticket assign/claim/unclaim` |
 | ticketmanager.notify.change.comment | Alert for `/ticket comment` |
+| ticketmanager.notify.change.massclose | Alert for `/ticket closeall` |
 | ticketmanager.notify.change.close | Alert for `/ticket close` |
 | ticketmanager.notify.change.reopen | Alert for  `/ticket reopen` |
+| ticketmanager.notify.change.priority | Alert for  `/ticket setpriority` |
 ***
 ### Mass Notifications
 Immediately notify users of any ticket changes for any ticket.
@@ -108,6 +112,7 @@ Gives access to all command and commandarg nodes
 | ticketmanager.command.search |
 | ticketmanager.command.setPriority |
 | ticketmanager.command.teleport |
+| ticketmanager.command.proxyteleport |
 | ticketmanager.command.view.all |
 | ticketmanager.command.view.own |
 | ticketmanager.command.viewdeep.all |
