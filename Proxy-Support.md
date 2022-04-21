@@ -16,6 +16,8 @@ When enabled, TicketManager performs the additional key functions:
 
 **MySQL must be used for proper functionality.** While not enforced, MySQL mode is the *only* database mode that syncs tickets across servers. Other database modes will cause servers to retain their own tickets which cannot be viewed on other servers.
 
+**Always match plugin versions between the proxy and the servers.** The plugin is only guaranteed to work with same plugin versions. Differing version may cause issues or fail to work.
+
 # Setup
 Please pay close attention to setup as misconfiguration will yield improper plugin operation. Note: This tutorial assumes you have an existing, operational network.
 
