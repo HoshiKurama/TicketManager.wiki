@@ -3,7 +3,7 @@ TicketManager 8.1.0+ supports the following proxies:
 - Velocity
 - Waterfall
 
-When enabled, TicketManager performs the additional key functions:
+When enabled, TicketManager performs additional key functions:
 - **Notification Forwarding:** Mass notifications and creator status ticket-change alerts will be forwarded to other networked servers running a supported plugin version with proxy mode enabled.
 - **Cross-Server Teleportation:** Tickets created on other networked servers may be teleported to provided the user has the correct permission.
 
