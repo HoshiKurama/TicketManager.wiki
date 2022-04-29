@@ -1,3 +1,6 @@
+NOTE: THIS TUTORIAL IS OUT OF DATE. DISCORD NOW ONLY ALLOWS USERS TO VIEW THE KEY ONCE
+***
+
 TicketManager 5.2.0+ supports Discord Notifications. When enabled, certain ticket actions will cause the plugin to send a notification to a text channel. Before continuing, there are a few important things to note:
 * TicketManager Discord integration is purely meant to be a notification system. As such, interactions with tickets from Discord is not possible.
 * The bot is also localized. The language used is linked to the console locale chosen in the config file.
