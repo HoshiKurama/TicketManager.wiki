@@ -3,7 +3,7 @@
 
 # General Information
 Tables listed below use this legend:
-- **✓✓**: Targeted compatibility
+- **✓✓**: Minimum/Targeted compatibility
 - **✓**: Confirmed compatibility
 - **?**: Unknown/Untested compatibility. Use at own risk
 - (empty): Incompatible
@@ -18,34 +18,34 @@ TicketManager assumes no compatibility for platform mismatches between the serve
 #  Plugin / Minecraft Compatibility
 
 ### Paper
-|  | **Minimum Java Version** | **Minecraft Version** |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| **Plugin Version** |  |  1.16.x | 1.17.x | 1.18 - 1.18.1  |  1.18.2 |
-| `8.0.0`+ | 17 |  |  |  | ✓✓ |
-| `6.1.2` to `7.0.1` | 17 |  |  | ✓✓ |  |
-| `4.1.0` to `6.1.1` | 16 |  | ✓✓ |  |  |
-| `2.0.0` to `4.0.1` | 11 | ✓✓ |  |  |  |
+|  | **Minimum Java Version** | **Minecraft Version** |  |  |  |  | 
+| --- | --- | --- | --- | --- | --- | --- | 
+| **Plugin Version** |  |  1.16.x | 1.17.x | 1.18 - 1.18.1  |  1.18.2 | 1.19 |
+| `8.0.0`+ | 17 |  |  |  | ✓✓ | ? (TBD) | 
+| `6.1.2` to `7.0.1` | 17 |  |  | ✓✓ |  |  | 
+| `4.1.0` to `6.1.1` | 16 |  | ✓✓ |  |  |  | 
+| `2.0.0` to `4.0.1` | 11 | ✓✓ |  |  |  |  | 
 
 ### Spigot
-|  | **Minimum Java Version** | **Minecraft Version** |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| **Plugin Version** |  |  1.16.x | 1.17.x | 1.18 - 1.18.1  |  1.18.2 |
-| `8.0.0`+ | 17 |  |  |  | ✓✓ |
-| `6.1.2` to `7.0.1` | 17 |  |  | ✓✓ | ? |  
-| `4.1.0` to `6.1.1` | 16 |  | ✓✓ |  |  |  
-| `2.0.0` to `4.0.1` | 11 | ✓✓ |  |  |  |  
+|  | **Minimum Java Version** | **Minecraft Version** |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Plugin Version** |  |  1.16.x | 1.17.x | 1.18 - 1.18.1  |  1.18.2 | 1.19 |
+| `8.0.0`+ | 17 |  |  |  | ✓✓ | ? (TBD) |
+| `6.1.2` to `7.0.1` | 17 |  |  | ✓✓ | ? | ? |
+| `4.1.0` to `6.1.1` | 16 |  | ✓✓ |  |  |  |
+| `2.0.0` to `4.0.1` | 11 | ✓✓ |  |  |  |  |
 
 ### Velocity (Bridge)
-|  | **Minimum Java Version** | **Minecraft Version** |
-| --- | --- | --- |  
-| **Plugin Version** |  | 1.18.x  |
-| `8.1.0` | 17 | ✓✓ |
+|  | **Minimum Java Version** | **Minecraft Version** |  |
+| --- | --- | --- | --- |  
+| **Plugin Version** |  | 1.18.x  | 1.19 |
+| `8.1.0` | 17 | ✓✓ | ? (TBD) |
 
 ### Waterfall (Bridge)
-|  | **Minimum Java Version** | **Minecraft Version** |
-| --- | --- | --- |  
-| **Plugin Version** |  | 1.18.x  |
-| `8.1.0` | 17 | ✓✓ |
+|  | **Minimum Java Version** | **Minecraft Version** |  |
+| --- | --- | --- | --- | 
+| **Plugin Version** |  | 1.18.x  | 1.19 |
+| `8.1.0` | 17 | ✓✓ | ? (TBD) |
 
 # Plugin / Proxy Bridge Compatibility
 
