@@ -3,7 +3,7 @@
 
 # General Information
 Tables listed below use this legend:
-- **✓✓**: Minimum/Targeted compatibility
+- **✓✓**: Targeted compatibility
 - **✓**: Confirmed compatibility
 - **?**: Unknown/Untested compatibility. Use at own risk
 - (empty): Incompatible
@@ -21,7 +21,8 @@ TicketManager assumes no compatibility for platform mismatches between the serve
 |  | **Minimum Java Version** | **Minecraft Version** |  |  |  |  | 
 | --- | --- | --- | --- | --- | --- | --- | 
 | **Plugin Version** |  |  1.16.x | 1.17.x | 1.18 - 1.18.1  |  1.18.2 | 1.19 |
-| `8.0.0`+ | 17 |  |  |  | ✓✓ | ? (TBD) | 
+| `8.2.2`+ (TBD) | 17 |  |  |  | ✓ | ✓✓ | 
+| `8.0.0` to `8.2.1` | 17 |  |  |  | ✓✓ | ✓ | 
 | `6.1.2` to `7.0.1` | 17 |  |  | ✓✓ |  |  | 
 | `4.1.0` to `6.1.1` | 16 |  | ✓✓ |  |  |  | 
 | `2.0.0` to `4.0.1` | 11 | ✓✓ |  |  |  |  | 
@@ -30,7 +31,8 @@ TicketManager assumes no compatibility for platform mismatches between the serve
 |  | **Minimum Java Version** | **Minecraft Version** |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Plugin Version** |  |  1.16.x | 1.17.x | 1.18 - 1.18.1  |  1.18.2 | 1.19 |
-| `8.0.0`+ | 17 |  |  |  | ✓✓ | ? (TBD) |
+| `8.2.2`+ (TBD) | 17 |  |  |  | ✓ | ✓✓ | 
+| `8.0.0` to `8.2.1` | 17 |  |  |  | ✓✓ | ✓ |
 | `6.1.2` to `7.0.1` | 17 |  |  | ✓✓ | ? | ? |
 | `4.1.0` to `6.1.1` | 16 |  | ✓✓ |  |  |  |
 | `2.0.0` to `4.0.1` | 11 | ✓✓ |  |  |  |  |
