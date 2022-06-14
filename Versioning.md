@@ -32,8 +32,8 @@ TicketManager assumes no compatibility for platform mismatches between the serve
 | --- | --- | --- | --- | --- | --- | --- |
 | **Plugin Version** |  |  1.16.x | 1.17.x | 1.18 - 1.18.1  |  1.18.2 | 1.19 |
 | `8.2.2`+ (TBD) | 17 |  |  |  | ✓ | ✓✓ | 
-| `8.0.0` to `8.2.1` | 17 |  |  |  | ✓✓ | ? |
-| `6.1.2` to `7.0.1` | 17 |  |  | ✓✓ | ? | ? |
+| `8.0.0` to `8.2.1` | 17 |  |  |  | ✓✓ | ✓ |
+| `6.1.2` to `7.0.1` | 17 |  |  | ✓✓ | ✓ | ✓ |
 | `4.1.0` to `6.1.1` | 16 |  | ✓✓ |  |  |  |
 | `2.0.0` to `4.0.1` | 11 | ✓✓ |  |  |  |  |
 
@@ -42,7 +42,7 @@ TicketManager assumes no compatibility for platform mismatches between the serve
 | --- | --- | --- | --- |  
 | **Plugin Version** |  | 3.0.0 - 3.1.2  | 4.0.0 |
 | `1.1` | 17 | ✓✓ |  |
-| `Initial` | 17 | ✓✓ |  |
+| `8.1.0` | 17 | ✓✓ |  |ff
 
 ### Waterfall (Bridge)
 |  | **Minimum Java Version** | **Minecraft Version** |  |
@@ -56,6 +56,7 @@ TicketManager assumes no compatibility for platform mismatches between the serve
 | **Bridge Version** | **Server Version** |  |
 | --- | --- | --- |
 |  | 8.1.0 | 8.2.0+ |
+
 | 8.1.0 | ✓✓ | ✓ |
 
 ### Waterfall (Bridge)
