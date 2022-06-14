@@ -15,13 +15,14 @@ Recent versions follow Semantic Versioning 2.0.0, or _Major.Minor.Patch_:
 
 TicketManager assumes no compatibility for platform mismatches between the server and the plugin target platform.
 
+
 #  Plugin / Minecraft Compatibility
 
 ### Paper
 |  | **Minimum Java Version** | **Minecraft Version** |  |  |  |  | 
 | --- | --- | --- | --- | --- | --- | --- | 
 | **Plugin Version** |  |  1.16.x | 1.17.x | 1.18 - 1.18.1  |  1.18.2 | 1.19 |
-| `8.2.2`+ (TBD) | 17 |  |  |  | ✓ | ✓✓ | 
+| `8.2.2`+ | 17 |  |  |  | ✓ | ✓✓ | 
 | `8.0.0` to `8.2.1` | 17 |  |  |  | ✓✓ | ✓ | 
 | `6.1.2` to `7.0.1` | 17 |  |  | ✓✓ |  |  | 
 | `4.1.0` to `6.1.1` | 16 |  | ✓✓ |  |  |  | 
@@ -31,7 +32,7 @@ TicketManager assumes no compatibility for platform mismatches between the serve
 |  | **Minimum Java Version** | **Minecraft Version** |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Plugin Version** |  |  1.16.x | 1.17.x | 1.18 - 1.18.1  |  1.18.2 | 1.19 |
-| `8.2.2`+ (TBD) | 17 |  |  |  | ✓ | ✓✓ | 
+| `8.2.2`+ | 17 |  |  |  | ✓ | ✓✓ | 
 | `8.0.0` to `8.2.1` | 17 |  |  |  | ✓✓ | ✓ |
 | `6.1.2` to `7.0.1` | 17 |  |  | ✓✓ | ✓ | ✓ |
 | `4.1.0` to `6.1.1` | 16 |  | ✓✓ |  |  |  |
@@ -42,28 +43,31 @@ TicketManager assumes no compatibility for platform mismatches between the serve
 | --- | --- | --- | --- |  
 | **Plugin Version** |  | 3.0.0 - 3.1.2  | 4.0.0 |
 | `1.1` | 17 | ✓✓ |  |
-| `8.1.0` | 17 | ✓✓ |  |ff
+| `8.1.0` | 17 | ✓✓ |  |
 
 ### Waterfall (Bridge)
-|  | **Minimum Java Version** | **Minecraft Version** |  |
+|  | **Minimum Java Version** | **Waterfall Version** |  |
 | --- | --- | --- | --- | 
-| **Plugin Version** |  | 1.18.x  | 1.19 |
-| `8.1.0` | 17 | ✓✓ | ? (TBD) |
+| **Plugin Version** |  | 1.18-R0.1  | 1.19-R0.1+ |
+| `1.1` | 17 | ✓ | ✓✓ |
+| `8.1.0` | 17 | ✓✓ | ✓ |
+
 
 # Plugin / Proxy Bridge Compatibility
 
 ### Velocity (Bridge)
-| **Bridge Version** | **Server Version** |  |
+|  | **Server Version** |  |
 | --- | --- | --- |
-|  | 8.1.0 | 8.2.0+ |
-
-| 8.1.0 | ✓✓ | ✓ |
+| **Bridge Version** | 8.1.0 | 8.2.0+ |
+| `1.1` | ✓ | ✓✓ |
+| `8.1.0` | ✓✓ | ✓ |
 
 ### Waterfall (Bridge)
-| **Bridge Version** | **Server Version** |  |
+|  | **Server Version** |  |
 | --- | --- | --- |
-|  | 8.1.0 | 8.2.0+ |
-| 8.1.0 | ✓✓ | ✓ |
+| **Bridge Version** | 8.1.0 | 8.2.0+ |
+| `1.1` | ✓ | ✓✓ |
+| `8.1.0` | ✓✓ | ✓ |
 
 # Database Compatibility
 Database versions work independently of plugin versions. The naming scheme comes from the version a new layout was first introduced. TicketManager can only read data from databases on the same version.
