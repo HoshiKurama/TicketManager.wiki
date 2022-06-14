@@ -38,10 +38,11 @@ TicketManager assumes no compatibility for platform mismatches between the serve
 | `2.0.0` to `4.0.1` | 11 | ✓✓ |  |  |  |  |
 
 ### Velocity (Bridge)
-|  | **Minimum Java Version** | **Minecraft Version** |  |
+|  | **Minimum Java Version** | **Velocity Version** |  |
 | --- | --- | --- | --- |  
-| **Plugin Version** |  | 1.18.x  | 1.19 |
-| `8.1.0` | 17 | ✓✓ | ? (TBD) |
+| **Plugin Version** |  | 3.0.0 - 3.1.2  | 4.0.0 |
+| `1.1` | 17 | ✓✓ |  |
+| `Initial` | 17 | ✓✓ |  |
 
 ### Waterfall (Bridge)
 |  | **Minimum Java Version** | **Minecraft Version** |  |
