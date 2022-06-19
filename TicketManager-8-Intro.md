@@ -4,9 +4,9 @@ TicketManager is a powerful support-ticket plugin designed for both end-users an
 # Download and Installation
 The following subsections describe installation based on your chosen platform. Please download the appropriate version for your platform (Spigot, Paper, Sponge, Velocity, etc).
 
-[Version Compatibility Information](https://github.com/HoshiKurama/TicketManager/wiki/Versioning)
-[Main Plugin Releases](https://github.com/HoshiKurama/TicketManager/releases)
-[Proxy Bridge Releases](https://github.com/HoshiKurama/TicketManager-Bridge-Releases)
+[Version Compatibility Information](https://github.com/HoshiKurama/TicketManager/wiki/Versioning)  
+[Main Plugin Releases](https://github.com/HoshiKurama/TicketManager/releases)  
+[Proxy Bridge Releases](https://github.com/HoshiKurama/TicketManager-Bridge-Releases)  
 
 ## Paper
 Forks of Paper should also follow these instructions:
