@@ -2,7 +2,7 @@
 TicketManager is a powerful support-ticket plugin designed for both end-users and staff alike.
 
 # Download and Installation
-The following subsections describe installation based on your chosen platform. Please download the appropriate version for your platform (Spigot, Paper, Sponge, Velocity, etc).
+Please download the appropriate version for your platform (Spigot, Paper, Sponge, Velocity, etc).
 
 [Version Compatibility](https://github.com/HoshiKurama/TicketManager/wiki/Versioning)  
 [Main Plugin Releases](https://github.com/HoshiKurama/TicketManager/releases)  
