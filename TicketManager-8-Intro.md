@@ -8,6 +8,8 @@ Please download the appropriate version for your platform (Spigot, Paper, Sponge
 [Main Plugin Releases](https://github.com/HoshiKurama/TicketManager/releases)  
 [Proxy Bridge Releases](https://github.com/HoshiKurama/TicketManager-Bridge-Releases)  
 
+_Note: By default only OP users may perform commands. Please visit [permissions](https://github.com/HoshiKurama/TicketManager/wiki/TicketManager-8-Permissions) for node information. Three pre-defined nodes exist for users desiring immediate operation._
+
 ## Paper
 Forks of Paper should also follow these instructions:
 1. Place `TicketManager-Paper-X.X.X.jar` into plugins folder
