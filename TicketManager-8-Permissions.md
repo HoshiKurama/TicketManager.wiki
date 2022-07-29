@@ -64,6 +64,7 @@ Alerts users of the plugin's status.
 | ticketmanager.notify.error.message | See alerts that something went wrong |
 | ticketmanager.notify.info | See general plugin information, such as reloads and plugin locks/unlocks |
 | ticketmanager.notify.pluginUpdate | See when there's a plugin update on login |
+| ticketmanager.notify.proxyUpdate | See when there's a proxy update on login |
 ***
 ### Personal Ticket Change Alerts
 Immediately alert the creator when non-creators modify their tickets.
@@ -151,6 +152,7 @@ All notification permissions
 | ticketmanager.notify.info |
 | ticketmanager.massNotify.* |
 | ticketmanager.notify.pluginUpdate |
+| ticketmanager.notify.proxyUpdate |
 | ticketmanager.notify.change.* |  
 ***
 ### ticketmanager.*
