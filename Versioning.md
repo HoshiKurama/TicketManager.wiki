@@ -56,23 +56,26 @@ TicketManager assumes no compatibility for platform mismatches between the serve
 # Plugin / Proxy Bridge Compatibility
 
 ### Velocity (Bridge)
-|  | **Server Version** |  |
-| --- | --- | --- |
-| **Bridge Version** | 8.1.0 | 8.2.0+ |
-| `1.1`+ | ✓ | ✓✓ |
-| `8.1.0` | ✓✓ | ✓ |
+|  | **Server Version** |  |  |
+| --- | --- | --- | --- |
+| **Bridge Version** | 8.1.0 | 8.2.0 - 8.5.0 | 9.0.0+ |
+| `2.0`+ |  |  | ✓✓ |
+| `1.1-1.3` | ✓ | ✓✓ |  |
+| `8.1.0` | ✓✓ | ✓ |  |
 
 ### Waterfall (Bridge)
-|  | **Server Version** |  |
-| --- | --- | --- |
-| **Bridge Version** | 8.1.0 | 8.2.0+ |
-| `1.1`+ | ✓ | ✓✓ |
-| `8.1.0` | ✓✓ | ✓ |
+|  | **Server Version** |  |  |
+| --- | --- | --- | --- |
+| **Bridge Version** | 8.1.0 | 8.2.0 - 8.5.0 | 9.0.0+ |
+| `2.0`+ |  |  | ✓✓ |
+| `1.1-1.3` | ✓ | ✓✓ |  |
+| `8.1.0` | ✓✓ | ✓ |  |
 
 # Database Compatibility
 Database versions work independently of plugin versions. The naming scheme comes from the version a new layout was first introduced. TicketManager can only read data from databases on the same version.
 | Plugin Version | Database Version |
 | --- | --- |
+| `9.x.x` | V8 |
 | `8.x.x` | V8 |
 | `7.x.x` | V4 |
 | `6.x.x` | V4 |
