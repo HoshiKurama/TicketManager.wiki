@@ -1,47 +1,33 @@
+# Purpose
+This page explains tabulates compatibility between:
+1. the SE and server version
+2. the PBE and proxy version
+3. the SE and the PBE.
+
+_Note: this page does not tabulate add-on information. Please follow instructions given by the add-on's repository or developer_
 
 
-
-# General Information
-Tables listed below use this legend:
-- **✓✓**: Targeted compatibility
-- **✓**: Confirmed compatibility
-- **?**: Unknown/Untested compatibility. Use at own risk
-- (empty): Incompatible
-
-Recent versions follow Semantic Versioning 2.0.0, or _Major.Minor.Patch_:
-* **Major:** Incompatible API changes
-* **Minor:** Functionality added in a backwards-compatible manner
-* **Patch:** Backwards-compatible bug fixes.  
-
-TicketManager assumes no compatibility for platform mismatches between the server and the plugin target platform.
-
-
-#  Plugin / Minecraft Compatibility
-
-### Paper
-|  | **Minimum Java Version** | **Minecraft Version** |  |  |  |  | 
-| --- | --- | --- | --- | --- | --- | --- | 
-| **Plugin Version** |  |  1.16.x | 1.17.x | 1.18 - 1.18.1  |  1.18.2 | 1.19+ |
-| `8.2.2`+ | 17 |  |  |  | ✓ | ✓✓ | 
-| `8.0.0` to `8.2.1` | 17 |  |  |  | ✓✓ | ✓ | 
-| `6.1.2` to `7.0.1` | 17 |  |  | ✓✓ |  |  | 
-| `4.1.0` to `6.1.1` | 16 |  | ✓✓ |  |  |  | 
-| `2.0.0` to `4.0.1` | 11 | ✓✓ |  |  |  |  | 
+# SE / Server Compatibility
+### ![](https://i.imgur.com/jQ9tKP0.png) Paper
+![](https://i.imgur.com/yjJsifS.png)
 
 ### Spigot
-|  | **Minimum Java Version** | **Minecraft Version** |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Plugin Version** |  |  1.16.x | 1.17.x | 1.18 - 1.18.1  |  1.18.2 | 1.19 |
-| `8.2.2`+ | 17 |  |  |  | ✓ | ✓✓ | 
-| `8.0.0` to `8.2.1` | 17 |  |  |  | ✓✓ | ✓ |
-| `6.1.2` to `7.0.1` | 17 |  |  | ✓✓ | ✓ | ✓ |
-| `4.1.0` to `6.1.1` | 16 |  | ✓✓ |  |  |  |
-| `2.0.0` to `4.0.1` | 11 | ✓✓ |  |  |  |  |
+![](https://i.imgur.com/FkaN3Bj.png)
+
+# PBE / Proxy Compatibility
+### Velocity
+
+
+### Waterfall
+
+
+---
+==== OLD ===
 
 ### Velocity (Bridge)
 |  | **Minimum Java Version** | **Velocity Version** |  |
 | --- | --- | --- | --- |  
-| **Plugin Version** |  | 3.0.0 - 3.1.2  | 4.0.0 |
+| **Plugin Version** |  | 3.0.0 - 3.1.2  | 3.2.0 |
 | `1.1`+ | 17 | ✓✓ |  |
 | `8.1.0` | 17 | ✓✓ |  |
 
