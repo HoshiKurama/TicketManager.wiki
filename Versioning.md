@@ -1,4 +1,3 @@
-# Purpose
 This page explains tabulates compatibility between:
 1. the SE and server version
 2. the PBE and proxy version
@@ -11,7 +10,7 @@ _Note: this page does not tabulate add-on information. Please follow instruction
 ### ![](https://i.imgur.com/jQ9tKP0.png) Paper
 ![](https://i.imgur.com/yjJsifS.png)
 
-### Spigot
+### ![](https://i.imgur.com/pVqmhgo.png) Spigot
 ![](https://i.imgur.com/FkaN3Bj.png)
 
 # PBE / Proxy Compatibility
