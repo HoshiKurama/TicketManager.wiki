@@ -1,10 +1,14 @@
-This page explains tabulates compatibility between:
+TicketManager assumes all compatibilities are met during runtime. That is, end-users are responsible for providing a proper operational environment. This page explains tabulates compatibility between:
 1. the SE and server version
 2. the PBE and proxy version
 3. the SE and the PBE.
 
 _Note: this page does not tabulate add-on information. Please follow instructions given by the add-on's repository or developer_
 
+# Guide
+All tables on this page utilize colour coding to denote compatibility. The table below illustrates this:
+
+![](https://i.imgur.com/PyDeoyQ.png)
 
 # SE / Server Compatibility
 ### ![](https://i.imgur.com/jQ9tKP0.png) Paper
