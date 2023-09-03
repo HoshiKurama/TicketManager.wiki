@@ -1,7 +1,6 @@
 Welcome to the TicketManager Wiki! This page should point you in the right direction for whatever you may need.
 
-# Plugin Links
-Looking for a particular plugin and/or its repo in the TicketManager ecosystem? Find it here:
+# Links
 ###### Core GitHub Repos:
 [API](https://github.com/HoshiKurama/TicketManager_API) |
 [Proxy Bridge Edition](https://github.com/HoshiKurama/TicketManager-Bridge-Releases) |
@@ -11,26 +10,22 @@ Looking for a particular plugin and/or its repo in the TicketManager ecosystem? 
 [DiscordBot](https://github.com/HoshiKurama/TicketManagerDiscord) |
 [ExtraDatabases](https://github.com/HoshiKurama/TicketManager-Extra-Databases)
 
-# Other Links
-Looking for all other links? Find them here:
 ###### Advertisements:
 [Hangar](https://hangar.papermc.io/HoshiKurama/TicketManager) |
 [SpigotMC](https://www.spigotmc.org/resources/ticketmanager-advanced-ticket-plugin.91178/)
+
 ###### Other:
 [Discord Server](https://discord.gg/uTDdedCBAN)
 
+# Getting Started
+Don't know or looking for where to start? These links are a great place!
 
+Versioning |
+Installation |
 
+# After Installation
+Once you have the plugin installed, head here!
 
----
-# OLD
----
-## English
-Latest TicketManager version wiki:  
-[TicketManager 8 Wiki](https://github.com/HoshiKurama/TicketManager/wiki/TicketManager-8-Intro)
-  
-Previous TicketManager information:  
-[TicketManager 7 Wiki](https://github.com/HoshiKurama/TicketManager/wiki/TicketManager-7-Wiki)
-  
-Other pages:  
-[Database Update Information:](https://github.com/HoshiKurama/TicketManager/wiki/Database-Update-Information)  
+Commands |
+Permissions |
+Proxy |
