@@ -34,39 +34,6 @@ All tables on this page utilize colour coding to denote compatibility. The table
 ![](https://i.imgur.com/tV9T4Z3.png)
 
 ## SE ↔ PBE Compatibility
----
-==== OLD ===
+When creating a TM network, users must consider compatibility between the PBE and SE(s).
 
-
-
-# Plugin / Proxy Bridge Compatibility
-
-### Velocity (Bridge)
-|  | **Server Version** |  |  |
-| --- | --- | --- | --- |
-| **Bridge Version** | 8.1.0 | 8.2.0 - 8.5.0 | 9.0.0+ |
-| `2.0`+ |  |  | ✓✓ |
-| `1.1-1.3` | ✓ | ✓✓ |  |
-| `8.1.0` | ✓✓ | ✓ |  |
-
-### Waterfall (Bridge)
-|  | **Server Version** |  |  |
-| --- | --- | --- | --- |
-| **Bridge Version** | 8.1.0 | 8.2.0 - 8.5.0 | 9.0.0+ |
-| `2.0`+ |  |  | ✓✓ |
-| `1.1-1.3` | ✓ | ✓✓ |  |
-| `8.1.0` | ✓✓ | ✓ |  |
-
-# Database Compatibility
-Database versions work independently of plugin versions. The naming scheme comes from the version a new layout was first introduced. TicketManager can only read data from databases on the same version.
-| Plugin Version | Database Version |
-| --- | --- |
-| `9.x.x` | V8 |
-| `8.x.x` | V8 |
-| `7.x.x` | V4 |
-| `6.x.x` | V4 |
-| `5.x.x` | V4 |
-| `4.x.x` | V4 |
-| `3.x.x` | V2 |
-| `2.x.x` | V2 |
-| `1.x.x` | V1 |
+![](https://i.imgur.com/Z6EiRUg.png)
