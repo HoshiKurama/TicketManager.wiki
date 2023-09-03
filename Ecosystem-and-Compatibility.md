@@ -5,7 +5,7 @@ The TicketManager ecosystem is split into three systems:
 - **Addons:** Distinct plugins which hook into the TM:SE API to extend plugin functionality.
 
 # Compatibility
-TicketManager assumes all compatibilities are met during runtime. That is, end-users are responsible for providing a proper operational environment. This page explains tabulates compatibility between:
+TicketManager assumes all compatibilities are met during runtime. That is, end-users are responsible for providing a proper operational environment. This page tabulates compatibility between:
 1. the SE and server version
 2. the PBE and proxy version
 3. the SE and the PBE.
