@@ -13,7 +13,7 @@ TicketManager assumes all compatibilities are met during runtime. That is, end-u
 _Note: this page does not tabulate add-on information. Please follow instructions given by the add-on's repository or developer_
 
 ## Guide
-All tables on this page utilize colour coding to denote compatibility. The table below illustrates this:
+All tables on this page utilize colour coding to denote compatibility.
 
 ![](https://i.imgur.com/PyDeoyQ.png)
 
