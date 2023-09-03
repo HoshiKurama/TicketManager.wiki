@@ -1,3 +1,10 @@
+# Ecosystem
+The TicketManager ecosystem is split into three systems:
+- **Standalone Edition (SE):** Contains the plugin itself and handles computations. All servers/networks must have at least 1 operational SE.
+- **Proxy Bridge Edition (PBE):** Connects SEs into a network via a proxy platform. PBEs only pass messages around and enable proxy-related behaviour.
+- **Addons:** Distinct plugins which hook into the TM:SE API to extend plugin functionality.
+
+# Compatibility
 TicketManager assumes all compatibilities are met during runtime. That is, end-users are responsible for providing a proper operational environment. This page explains tabulates compatibility between:
 1. the SE and server version
 2. the PBE and proxy version
@@ -5,41 +12,31 @@ TicketManager assumes all compatibilities are met during runtime. That is, end-u
 
 _Note: this page does not tabulate add-on information. Please follow instructions given by the add-on's repository or developer_
 
-# Guide
+## Guide
 All tables on this page utilize colour coding to denote compatibility. The table below illustrates this:
 
 ![](https://i.imgur.com/PyDeoyQ.png)
 
-# SE / Server Compatibility
+## Standalone Edition Compatibility
+
+
 ### ![](https://i.imgur.com/jQ9tKP0.png) Paper
 ![](https://i.imgur.com/yjJsifS.png)
 
 ### ![](https://i.imgur.com/pVqmhgo.png) Spigot
 ![](https://i.imgur.com/FkaN3Bj.png)
 
-# PBE / Proxy Compatibility
-### Velocity
-
+## Proxy Bridge Edition Compatibility
+### ![](https://i.imgur.com/fsfEF8V.png) Velocity
+![](https://i.imgur.com/EaheBFm.png)
 
 ### Waterfall
+![](https://i.imgur.com/tV9T4Z3.png)
 
-
+## SE ↔ PBE Compatibility
 ---
 ==== OLD ===
 
-### Velocity (Bridge)
-|  | **Minimum Java Version** | **Velocity Version** |  |
-| --- | --- | --- | --- |  
-| **Plugin Version** |  | 3.0.0 - 3.1.2  | 3.2.0 |
-| `1.1`+ | 17 | ✓✓ |  |
-| `8.1.0` | 17 | ✓✓ |  |
-
-### Waterfall (Bridge)
-|  | **Minimum Java Version** | **Waterfall Version** |  |
-| --- | --- | --- | --- | 
-| **Plugin Version** |  | 1.18-R0.1  | 1.19-R0.1+ |
-| `1.1`+ | 17 | ✓ | ✓✓ |
-| `8.1.0` | 17 | ✓✓ | ✓ |
 
 
 # Plugin / Proxy Bridge Compatibility
