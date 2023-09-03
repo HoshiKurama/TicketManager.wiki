@@ -1,4 +1,8 @@
-Welcome to the TicketManager Wiki! This page should point you in the right direction for whatever you may need.
+Welcome to the TicketManager Wiki! TicketManager strives to be the best support-ticket management system in Minecraft. However, its extensive customizability and feature-set can feel intimidating. This wiki aims to provide detailed information on plugin setup, usage, and customization.
+
+The target audience for this wiki is older individuals with a necessity for a detailed understanding of the plugin. Consequently, much of this wiki will prefer technical language to concisely explain concepts and thus not recommended for children.
+
+This homepage links to various places within the TicketManager ecosystem. Additionally, it contains links to other TicketManager wiki pages. They are roughly in order, from version information and compatibility to operational features and commands.
 
 # Links
 ###### Core GitHub Repos:
@@ -18,14 +22,10 @@ Welcome to the TicketManager Wiki! This page should point you in the right direc
 [Discord Server](https://discord.gg/uTDdedCBAN)
 
 # Getting Started
-Don't know or looking for where to start? These links are a great place!
-
 [Ecosystem & Compatibility](https://github.com/HoshiKurama/TicketManager/wiki/Ecosystem-and-Compatibility) |
 Installation |
 
 # After Installation
-Once you have the plugin installed, head here!
-
-Commands |
 Permissions |
-Proxy |
+Commands |
+Addons
