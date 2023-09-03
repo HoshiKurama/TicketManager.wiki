@@ -36,4 +36,4 @@ All tables on this page utilize colour coding to denote compatibility. The table
 ## SE ↔ PBE Compatibility
 When creating a TM network, users must consider compatibility between the PBE and SE(s).
 
-![](https://i.imgur.com/Z6EiRUg.png)
+![](https://i.imgur.com/uIBleud.png)
