@@ -20,7 +20,7 @@ Welcome to the TicketManager Wiki! This page should point you in the right direc
 # Getting Started
 Don't know or looking for where to start? These links are a great place!
 
-Versioning |
+[Ecosystem & Compatibility](https://github.com/HoshiKurama/TicketManager/wiki/Ecosystem-and-Compatibility) |
 Installation |
 
 # After Installation
