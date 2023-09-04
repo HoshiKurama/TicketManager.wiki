@@ -1,11 +1,13 @@
-TicketManager has many permissions. While users can select individual nodes, individuals desiring immediate plugin functionalty may use the following preset nodes:
+Permissions are a crucial aspect of TicketManager’s flexibility. Whereas the configuration files dictate how the plugin itself operates, permissions dictate how players interact with the plugin.
+
+TicketManager has 3 preset nodes for users requiring immediate operation:
  - **`ticketmanager.*`:** Admins
  - **`ticketmanager.manage`:** Moderators
  - **`ticketmanager.basic`:** Players.
 
-Most permission nodes are self-explanatory. However, a few nodes use the following format:
-- **`random.node.all`:** Allows user to execute the command regardless of ticket creator
-- **`random.node.own`:** Allows user to execute the command only on tickets they created.
+A few nodes come in pairs with the format below and indicate that the command takes the creator of the ticket(s) into account:
+- **`random.node.own`:** Only allows command execution for tickets a user has created.
+- **`random.node.all`:** Ignores ticket ownership.
 
 Nodes without this distinction do not take ticket ownership into account.
 
@@ -22,7 +24,6 @@ Responsible for performing commands.
 | ticketmanager.command.closeAll | `/ticket closeall` |
 | ticketmanager.command.comment.all | `/ticket comment` |
 | ticketmanager.command.comment.own | `/ticket comment` |
-| ticketmanager.command.convertDatabase | `/ticket convertdatabase` |
 | ticketmanager.command.create | `/ticket create` |
 | ticketmanager.command.help | `/ticket help` |
 | ticketmanager.command.history.all | `/ticket history` |
@@ -33,8 +34,8 @@ Responsible for performing commands.
 | ticketmanager.command.search | `/ticket search` |
 | ticketmanager.command.setPriority | `/ticket setpriority` |
 | ticketmanager.command.teleport | `/ticket teleport` on same server |
-| ticketmanager.command.proxyteleport | `/ticket teleport` across a proxy network (Paper Only) |
-| ticketmanager.command.view.all | `/ticket view' for any ticket |
+| ticketmanager.command.proxyteleport | `/ticket teleport` across a proxy network |
+| ticketmanager.command.view.all | `/ticket view` for any ticket |
 | ticketmanager.command.view.own | `/ticket view` |
 | ticketmanager.command.viewdeep.all | `/ticket deepview` |
 | ticketmanager.command.viewdeep.own | `/ticket deepview` |
@@ -102,7 +103,6 @@ Gives access to all command and commandarg nodes
 | ticketmanager.command.closeAll |
 | ticketmanager.command.comment.all |
 | ticketmanager.command.comment.own |
-| ticketmanager.command.convertDatabase |
 | ticketmanager.command.create |
 | ticketmanager.command.help |
 | ticketmanager.command.history.all |
