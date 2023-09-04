@@ -2,7 +2,7 @@ Welcome to the TicketManager Wiki! TicketManager strives to be the best support-
 
 The target audience for this wiki is older individuals with a necessity for a detailed understanding of the plugin. Consequently, much of this wiki will prefer technical language to concisely explain concepts and thus not recommended for children.
 
-This homepage links to various places within the TicketManager ecosystem. Additionally, it contains links to other TicketManager wiki pages. They are roughly in order, from version information and compatibility to operational features and commands.
+This homepage links to various places within the TicketManager ecosystem. Additionally, it contains links to other TicketManager wiki pages. The latter links are roughly in order of need for new users, from version information and compatibility to operational features and commands.
 
 # Links
 ###### Core GitHub Repos:
