@@ -6,7 +6,7 @@ Setup occurs the same as any other plugin:
 2. Run the server
 3. Modify the generated configuration file as desired.
 
-Configuration file changes can safely be hot-loaded with the `/ticket reload` command. By default, only OP users may perform commands. Users with only one server and no addons can proceed to [permission configuration](https://github.com/HoshiKurama/TicketManager/wiki/TicketManager-8-Permissions). Otherwise, keep reading.
+Configuration file changes can safely be hot-loaded with the `/ticket reload` command. By default, only OP users may perform commands. Users with only one server and no addons can proceed to [permission configuration](https://github.com/HoshiKurama/TicketManager/wiki/Permissions). Otherwise, keep reading.
 
 # PBE
 For each server you wish to include in the TM network:
