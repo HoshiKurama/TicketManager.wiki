@@ -26,6 +26,6 @@ This homepage links to various places within the TicketManager ecosystem. Additi
 [Installation](https://github.com/HoshiKurama/TicketManager/wiki/Installation) |
 
 # After Installation
-Permissions |
+[Permissions](https://github.com/HoshiKurama/TicketManager/wiki/Permissions) |
 Commands |
 Addons
