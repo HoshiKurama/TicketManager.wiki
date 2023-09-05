@@ -1,3 +1,7 @@
+NOTE: THIS PAGE IS OUT OF DATE AS OF SE 10.0.0
+
+***
+
 # Basic Information
 TicketManager 8.1.0+ supports the following proxies:
 - Velocity
