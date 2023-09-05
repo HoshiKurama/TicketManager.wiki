@@ -1,4 +1,5 @@
-NOTE: THIS TUTORIAL IS OUT OF DATE. DISCORD NOW ONLY ALLOWS USERS TO VIEW THE KEY ONCE
+NOTE: THIS TUTORIAL SERIOUSLY OUT OF DATE. A NEW ONE WILL BE POSTED ON THE ADDON REPO SOON
+
 ***
 
 TicketManager 5.2.0+ supports Discord Notifications. When enabled, certain ticket actions will cause the plugin to send a notification to a text channel. Before continuing, there are a few important things to note:
