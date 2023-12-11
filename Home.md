@@ -7,6 +7,7 @@ This homepage links to various places within the TicketManager ecosystem. Additi
 # Links
 ###### Core GitHub Repos:
 [API](https://github.com/HoshiKurama/TicketManager_API) |
+[Core](https://github.com/HoshiKurama/TicketManager-Core) |
 [Proxy Bridge Edition](https://github.com/HoshiKurama/TicketManager-Bridge-Releases) |
 [Standalone Edition](https://github.com/HoshiKurama/TicketManager)
 
