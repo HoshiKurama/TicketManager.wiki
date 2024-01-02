@@ -23,24 +23,25 @@ All tables on this page utilize colour coding to denote compatibility.
 ![](https://i.imgur.com/PyDeoyQ.png)
 
 ## Standalone Edition Compatibility
-
-
 ### ![](https://i.imgur.com/jQ9tKP0.png) Paper
-![](https://i.imgur.com/yjJsifS.png)
+![](https://i.imgur.com/fZN6vXX.png)
 
 ### ![](https://i.imgur.com/pVqmhgo.png) Spigot
-![](https://i.imgur.com/FkaN3Bj.png)
+![](https://i.imgur.com/Tq3yvJ6.png)
+
 
 ## Proxy Bridge Edition Compatibility
 ### ![](https://i.imgur.com/fsfEF8V.png) Velocity
-![](https://i.imgur.com/EaheBFm.png)
+![](https://i.imgur.com/xNXSqim.png)
 
 ### Waterfall
-![](https://i.imgur.com/tV9T4Z3.png)
+![](https://i.imgur.com/avHjVsE.png)
+
 
 ## SE ↔ PBE Compatibility
 When creating a TM network, users must consider compatibility between the PBE and SE(s).
-![](https://i.imgur.com/uIBleud.png)
+![](https://i.imgur.com/KI04nLP.png)
+
 
 ## Core Compatibility
 The core works differently from other components. Given version `X.Y.Z`, `X.Y` for TM:SE and TM:Core will always match the API version and should be consequently used with each other.
