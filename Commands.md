@@ -1,7 +1,3 @@
-NOTE: THIS PAGE IS OUT OF DATE AS OF 10.0.0. Much is the content below is the same with exception to /ticket assign and /ticket search. Expect new documentation soon!
-
-***
-
 TicketManager has many commands. Sometimes text is clickable, but usually users must interact with the plugin via commands. The remainder of this page provides details on each TM command.
 
 
