@@ -10,14 +10,15 @@ Assigns a ticket to a specified user, phrase, or group.
 
 | Format |
 | --- |
-| `/ticket assign [Ticket ID] [Assignment...]` (Regular) |
-| `/ticket s.assign [ID] [Assignment...]` (Silent) |
+| `/ticket assign [Ticket ID] player [Player]` (Regular; to player) |
+| `/ticket assign [Ticket ID] group [Group]` (Regular; to group) |
+| `/ticket assign [Ticket ID] phrase [Phrase]` (Regular; a phrase) |
+| `/ticket s.assign [Ticket ID] player [Player]` (Silent; to player) |
+| `/ticket s.assign [Ticket ID] group [Group]` (Silent; to group) |
+| `/ticket s.assign [Ticket ID] phrase [Phrase]` (Silent; a phrase) |
 
-User or Group assignments appear as tab-completion options and affect assignment count.
+As implied above, assignments must specify the target. This impacts tab-completion options and affects assignment count.
 
-Group Assignments use the format "*::Group_Name*". For example, 
-- *Developer* → *::Developer*
-- *Mod* → *::Mod*
 # `claim`
 Asssigns a ticket to yourself.
 
@@ -51,13 +52,6 @@ Comments on a ticket.
 | --- |
 | `/ticket comment [Ticket ID] [Comment...]` (Regular) |
 | `/ticket s.comment [Ticket ID] [Comment...]` (Silent) |
-
-# `convertdatabase`
-Writes all data from the active database to the specified database. Plugin does not clear target database, so duplicate data will occur if command runs more than once without clearing previous data on target.
-
-[This page](https://github.com/HoshiKurama/TicketManager/wiki/TicketManager-8-Database-Types) covers database types
-
-Format: `/ticket convertdatabase <Target Type>`
 
 # `create`
 Creates a ticket.
@@ -123,34 +117,44 @@ Reopens a ticket.
 # `search`
 Searches for all tickets in the database that meet the specified constraints.
 
-Format: `/ticket search [Constraints...]`
+Format: `/ticket search where [Constraints...]`
 
 A few helpful notes about this command:
-- Constraint order can does not matter. Example:
-	- `creator:HoshiKurama time:4h priority:3`
-	- `time:4h priority:3 creator:HoshiKurama`
+- All constraints follow the same pattern:
+	- `type <symbol> value(s)`
+- Applicable symbols vary with the constraint type
+- Multiple constraints are combined with `&&` and makes results match ALL constraints. For example,
+	- `creator = HoshiKurama && priority = 5`
+- Constraint order does not matter. For example:
+	- `creator = HoshiKurama && time < 4 hours && priority != 3`
+	- `time < 4 hours && priority != 3 && creator = HoshiKurama`
 	- Both yield identical results
-- Repeated criteria override the searched value. Example:
-	- `creator:HoshiKurama priority:1 priority:3`
-	- `creator:HoshiKurama priority:3`
+- Repeated criteria override the searched value. For example:
+	- `creator = HoshiKurama && priority = 1 && priority = 3`
+	- `creator = HoshiKurama && priority = 3`
 	- Both yield identical results.
-- Constraints take 2 forms:
-	- "*Constraint:Value*" for single-value constraints (SVC)
-	- "*Constraint:Value,Value,...*" for multi-value constraints (MVC)
-- Unsupported constraints are filtered out
-- Console may be targeted where applicable.
 
-| Keyword | Type | Description | Examples |
+##### Unique Keyword Notes
+- `keywords`: can accept multiple values separated by `||`. For example:
+	- `keywords = Kotlin || TicketManager || Hoshi`
+- `assignedto`: assignments are checks by assignment type. For example:
+	- `assignedto = user HoshiKurama` (to user HoshiKurama)
+	- `assignedto = group admin` (to group admin)
+	- `assignedto = phrase insert phrase here` (to "insert phrase here")
+	- `assignedto = Console` (to Console)
+	- `assignedto = Nobody` (not assigned to anyone)
+
+| Keyword | Symbols | Description | Examples |
 | --- | --- | --- | --- |
-| `assignedto` | SVC | Ticket assignment | `assignedto:HoshiKurama`, `assignedto:::Developer`, |
-| `closedby` | SVC | User who has closed the ticket before | `closedby:HoshiKurama` |
-| `creator` | SVC | Creator's name | `creator:HoshiKurama` |
-| `keywords` | SVC or MVC | Keywords within the initial ticket and subsequent comments. Keywords may or may not be in the same comment | `keywords:Kotlin`, `keywords:Kotlin,Java` |
-| `lastclosedby` | SVC | Last user to close ticket | `lastclosedby:HoshiKurama` |
-| `priority` | SVC | Priority between 1 and 5 | `priority:3` |
-| `status` | SVC | Ticket Status | `status:OPEN`,`status:CLOSED` |
-| `time` | SVC | Ticket's maximum age. s, m, h, d, w, y are valid timeframes | `time:2d`, `time:3y34w14d6h14m4s` |
-| `world` | SVC | name of world ticket was created in | `world:world_THE_END` |
+| `assignedto` | `=`, `!=` | Ticket assignment | `assignedto = user HoshiKurama`, `assignedto != group Developer`, |
+| `closedby` | `=`, `!=`| User who has closed the ticket before | `closedby = HoshiKurama` |
+| `creator` | `=`, `!=`| Creator's name | `creator = HoshiKurama` |
+| `keywords` | `=`, `!=` | Keywords within the initial ticket and subsequent comments. Keywords may or may not be in the same comment | `keywords = Kotlin`, `keywords = Kotlin \|\| Java` |
+| `lastclosedby` |`=`, `!=` | Last user to close ticket | `lastclosedby = HoshiKurama` |
+| `priority` | `=`, `!=`, `<`, `>` | Priority between 1 and 5 or LOWEST to HIGHEST | `priority != 3`, `priority > NORMAL` |
+| `status` | `=`, `!=` | Ticket Status | `status = OPEN`, `status = CLOSED` |
+| `time` | `=`, `!=` | Ticket's maximum age | `time > 2 weeks`, `time < 4 weeks 12 hours 13 seconds` |
+| `world` | `=`, `!=` | name of world ticket was created in | `world = world_THE_END` |
 
 # `setpriority`
 Sets a ticket's priority.
@@ -163,6 +167,7 @@ Sets a ticket's priority.
 Priority values should be between 1 and 5 inclusive, with
 - 1: lowest priority
 - 5: highest priority
+Alternatively, use LOWEST to HIGHEST.
 
 # `teleport`
 Teleport to a ticket's creation location
