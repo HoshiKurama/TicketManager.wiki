@@ -28,5 +28,5 @@ This homepage links to various places within the TicketManager ecosystem. Additi
 
 # After Installation
 [Permissions](https://github.com/HoshiKurama/TicketManager/wiki/Permissions) |
-Commands |
-Addons
+[Commands](https://github.com/HoshiKurama/TicketManager/wiki/Commands) |
+Extensions
