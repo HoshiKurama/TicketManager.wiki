@@ -24,9 +24,9 @@ This homepage links to various places within the TicketManager ecosystem. Additi
 
 # Getting Started
 [Ecosystem & Compatibility](https://github.com/HoshiKurama/TicketManager/wiki/Ecosystem-and-Compatibility) |
-[Installation](https://github.com/HoshiKurama/TicketManager/wiki/Installation) |
+[Installation](https://github.com/HoshiKurama/TicketManager/wiki/Installation) | [Proxy Support](https://github.com/HoshiKurama/TicketManager/wiki/Proxy-Support-(TM:PBE))
 
 # After Installation
 [Permissions](https://github.com/HoshiKurama/TicketManager/wiki/Permissions) |
 [Commands](https://github.com/HoshiKurama/TicketManager/wiki/Commands) |
-Extensions
+[Extensions & Addons](https://github.com/HoshiKurama/TicketManager/wiki/Extensions-&-Addons)
