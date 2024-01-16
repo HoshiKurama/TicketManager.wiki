@@ -12,7 +12,6 @@ This homepage links to various places within the TicketManager ecosystem. Additi
 [Standalone Edition](https://github.com/HoshiKurama/TicketManager)
 
 ######  Official Addons:
-[DiscordBot](https://github.com/HoshiKurama/TicketManagerDiscord) |
 [ExtraDatabases](https://github.com/HoshiKurama/TicketManager-Extra-Databases)
 
 ###### Advertisements:
