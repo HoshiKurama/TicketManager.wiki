@@ -24,7 +24,7 @@ All tables on this page utilize colour coding to denote compatibility.
 
 ## Standalone Edition Compatibility
 ### ![](https://i.imgur.com/jQ9tKP0.png) Paper
-![](https://i.imgur.com/fZN6vXX.png)
+![](https://i.imgur.com/ZeGC4pb.png)
 
 ### ![](https://i.imgur.com/pVqmhgo.png) Spigot
 ![](https://i.imgur.com/Tq3yvJ6.png)
